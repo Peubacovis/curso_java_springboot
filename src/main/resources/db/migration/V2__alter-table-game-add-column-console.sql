@@ -1,0 +1,1 @@
+alter table game add console VARCHAR(50);
